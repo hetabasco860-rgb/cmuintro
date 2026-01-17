@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pre-College Computer Science Online • Course Overview • Carnegie Mellon University</title>
+  <meta name="description" content="Academic course overview for a pre-college computer science online program covering AP CSA and AP CSP, plus deeper extensions." />
+
+  <style>
+    :root{
+      --cmu-red:#A6192E;
+      --ink:#111;
+      --muted:#444;
+      --line:#D6D6D6;
+      --bg:#F4F4F4;
+      --paper:#FFFFFF;
+      --header:#FAFAFA;
+      --link:#0B3D91;
+      --max:1120px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      line-height:1.45;
+    }
+
+    a{color:var(--link); text-decoration:underline}
+    a:hover{opacity:.92}
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:26px 18px 60px;
+    }
+
+    /* ===== Institutional header (same style as your payment page) ===== */
+    .masthead{
+      background:var(--paper);
+      border:1px solid var(--line);
+    }
+    .masthead-top{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      padding:18px;
+      border-bottom:4px solid var(--cmu-red);
+      background:var(--header);
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+    }
+    .seal{
+      width:46px;
+      height:46px;
+      border:1px solid var(--line);
+      background:#fff;
+      display:grid;
+      place-items:center;
+      font-weight:700;
+      letter-spacing:.5px;
+      font-size:14px;
+    }
+    .brand-text strong{
+      display:block;
+      font-size:18px;
+    }
+    .brand-text small{
+      display:block;
+      color:var(--muted);
+      font-size:12px;
+      margin-top:2px;
+    }
+    .meta{
+      text-align:right;
+      font-size:12px;
+      color:var(--muted);
+    }
+    .meta div{margin-top:2px}
+
+    .masthead-body{
+      padding:16px 18px;
+    }
+    .crumb{
+      font-size:12px;
+      color:var(--muted);
+      margin-bottom:6px;
+    }
+    h1{
+      margin:0 0 10px;
+      font-size:22px;
+    }
+    .lead{
+      margin:0;
+      font-size:14px;
+      max-width:96ch;
+    }
+
+    .status-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      margin-top:12px;
+    }
+    .status-box{
+      border:1px solid var(--line);
+      background:#FCFCFC;
+      padding:10px;
+      font-size:13px;
+    }
+    .status-box b{font-weight:700}
+    .tag{
+      display:inline-block;
+      padding:2px 8px;
+      border:1px solid #C9A5AA;
+      background:#FFF5F6;
+      color:#6B0F1C;
+      font-weight:700;
+      font-size:12px;
+      margin-left:6px;
+      white-space:nowrap;
+    }
+
+    /* ===== Layout ===== */
+    main{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap:16px;
+      margin-top:16px;
+      align-items:start;
+    }
+    @media (max-width: 960px){
+      main{grid-template-columns:1fr}
+      .meta{text-align:left}
+    }
+
+    .panel{
+      background:var(--paper);
+      border:1px solid var(--line);
+      padding:16px 18px;
+    }
+    h2{
+      font-size:16px;
+      margin:0 0 8px;
+    }
+    h3{
+      font-size:14px;
+      margin:16px 0 6px;
+    }
+    .muted{color:var(--muted)}
+    .rule{
+      height:1px;
+      background:var(--line);
+      margin:14px 0;
+    }
+
+    /* ===== Tables ===== */
+    table{
+      width:100%;
+      border-collapse:collapse;
+      font-size:13px;
+    }
+    th, td{
+      border:1px solid var(--line);
+      padding:10px 8px;
+      vertical-align:top;
+    }
+    th{
+      background:#F1F1F1;
+      width:34%;
+      text-align:left;
+    }
+
+    /* ===== Lists ===== */
+    ul, ol{
+      font-size:13px;
+      margin:6px 0 0 18px;
+    }
+    li{margin:6px 0}
+
+    /* ===== Sidebar blocks ===== */
+    .callout{
+      border:1px solid var(--line);
+      background:#FCFCFC;
+      padding:10px 12px;
+      font-size:13px;
+    }
+    .small{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:8px;
+    }
+
+    /* ===== Curriculum grid (paper-like) ===== */
+    .module{
+      border:1px solid var(--line);
+      background:#FCFCFC;
+      padding:10px 12px;
+      margin-top:10px;
+      font-size:13px;
+    }
+    .module b{font-weight:700}
+    .module .sub{
+      color:var(--muted);
+      margin-top:4px;
+      font-size:12px;
+    }
+    .module ul{margin:8px 0 0 18px}
+    .module li{margin:5px 0}
+
+    /* ===== Footer ===== */
+    footer{
+      margin-top:16px;
+      font-size:12px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- ===== Header ===== -->
+    <header class="masthead" aria-label="Institution header">
+      <div class="masthead-top">
+        <div class="brand" aria-label="Carnegie Mellon University">
+          <div class="seal" aria-hidden="true">CMU</div>
+          <div class="brand-text">
+            <strong>Carnegie Mellon University</strong>
+            <small>Pre-College Programs · School of Computer Science</small>
+          </div>
+        </div>
+        <div class="meta" aria-label="Document metadata">
+          <div><b>Course Information Portal</b></div>
+          <div>Document: Course Overview</div>
+          <div>Reference: PCS-ONLINE-CSA-CSP</div>
+        </div>
+      </div>
+
+      <div class="masthead-body">
+        <div class="crumb">Programs / Pre-College / Computer Science Online / Course Overview</div>
+        <h1>Pre-College Computer Science Online — Course Overview</h1>
+        <p class="lead">
+          This course is designed for high school students preparing for advanced study in computer science.
+          It covers <b>all AP Computer Science A (AP CSA)</b> and <b>all AP Computer Science Principles (AP CSP)</b> content,
+          and then goes further with university-prep depth: stronger problem-solving, cleaner program design,
+          and a more serious final project process. The format is fully online and structured as a formal academic sequence.
+        </p>
+
+        <div class="status-grid" aria-label="Program quick facts">
+          <div class="status-box">
+            <b>Audience:</b> High school (pre-college)<span class="tag">AP-ready</span>
+            <div class="small">Suitable for students currently taking AP courses or planning to take AP CSA / AP CSP.</div>
+          </div>
+          <div class="status-box">
+            <b>Coverage:</b> AP CSA + AP CSP<span class="tag">Full coverage</span>
+            <div class="small">Includes deeper extensions beyond AP for stronger CS preparation.</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Main ===== -->
+    <main>
+
+      <!-- LEFT: Detailed overview -->
+      <section class="panel" aria-label="Course overview and curriculum">
+
+        <h2>Program purpose</h2>
+        <p class="muted" style="margin:0;">
+          The program aims to help students move from “learning syntax” to “thinking like a programmer.”
+          Students will learn to write correct programs, explain solutions, analyze complexity at an intuitive level,
+          and build a final project that demonstrates real software reasoning and communication.
+        </p>
+
+        <div class="rule"></div>
+
+        <h2>What you will learn</h2>
+        <h3>AP CSP competencies (complete coverage)</h3>
+        <ul>
+          <li><b>Computing systems & networks:</b> how the internet moves data, how protocols coordinate communication, and how failures happen.</li>
+          <li><b>Data:</b> representation (binary, text, images), storage, cleaning, basic analysis, and visualization literacy.</li>
+          <li><b>Algorithms & programming:</b> algorithmic thinking, iteration, selection, abstraction, and testing habits.</li>
+          <li><b>Cybersecurity basics:</b> common attack types, encryption concepts, risk and mitigation, and responsible computing.</li>
+          <li><b>Impact of computing:</b> ethics, bias, privacy, intellectual property, and evaluating tech claims with evidence.</li>
+        </ul>
+
+        <h3>AP CSA competencies (complete coverage, Java-based)</h3>
+        <ul>
+          <li><b>Core Java programming:</b> variables, types, expressions, input/output concepts, and debugging workflow.</li>
+          <li><b>Control flow:</b> conditionals, loops, loop invariants (informally), common pitfalls, and correctness checking.</li>
+          <li><b>Methods:</b> parameters, return values, overloading basics, decomposition, and readable API design.</li>
+          <li><b>Objects & classes:</b> constructors, instance variables, encapsulation (<code>private</code>), and reasoning about state.</li>
+          <li><b>Arrays & ArrayList:</b> traversal patterns, searching, filtering, mutation, and off-by-one error prevention.</li>
+          <li><b>2D arrays:</b> grid problems, row/column traversal strategies, and modeling real structures.</li>
+          <li><b>Inheritance & polymorphism:</b> “is-a” modeling, overriding, dynamic dispatch intuition, and safer design choices.</li>
+          <li><b>Recursion:</b> base case + reduction, stack intuition, and using recursion for clean solutions.</li>
+        </ul>
+
+        <div class="rule"></div>
+
+        <h2>Beyond AP (university-prep depth)</h2>
+        <ul>
+          <li><b>Stronger problem-solving:</b> patterns for turning word problems into algorithms (decompose → model → implement → test).</li>
+          <li><b>Testing discipline:</b> systematic test cases, boundary cases, and failure-driven debugging.</li>
+          <li><b>Program design:</b> responsibility separation, clean interfaces, and maintainable structure (not “one big file”).</li>
+          <li><b>Data structures intuition:</b> when arrays vs lists matter, tradeoffs, and runtime thinking (informal Big-O).</li>
+          <li><b>Project quality:</b> requirements writing, milestones, demo narrative, and documentation that looks academic.</li>
+        </ul>
+
+        <div class="rule"></div>
+
+        <h2>Curriculum structure (20 sessions)</h2>
+        <p class="muted" style="margin:0;">
+          The sequence below shows a typical pacing plan. Instructors may adjust small details based on cohort readiness,
+          but the coverage targets remain the same: full AP CSP + full AP CSA + deeper extensions + one final project submission.
+        </p>
+
+        <!-- Modules (super detailed, paper-style blocks) -->
+        <div class="module">
+          <b>Unit 1 (Sessions 1–2): Orientation & computational thinking foundations</b>
+          <div class="sub">Goal: establish shared workflow, reasoning habits, and baseline programming readiness.</div>
+          <ul>
+            <li>Course expectations, academic integrity, and how we grade thinking (not just “it runs”).</li>
+            <li>Problem decomposition: inputs, outputs, constraints, edge cases.</li>
+            <li>Algorithm description: clear steps, pseudo-code style, and trace tables.</li>
+            <li>Debugging process: reproduce → isolate → fix → verify (with test evidence).</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 2 (Sessions 3–5): AP CSP — data & representation</b>
+          <div class="sub">Goal: understand how real information becomes data, and what is lost or preserved.</div>
+          <ul>
+            <li>Binary basics: bits/bytes, integers, overflow, and representation limits.</li>
+            <li>Text and media: character encoding, image pixels, simple compression ideas.</li>
+            <li>Data lifecycle: collection → cleaning → analysis → interpretation → communication.</li>
+            <li>Ethics in data: bias, sampling limitations, and misinterpretation risks.</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 3 (Sessions 6–8): AP CSA — Java fundamentals & control flow</b>
+          <div class="sub">Goal: write small correct programs and explain how each line affects state.</div>
+          <ul>
+            <li>Types, variables, expressions, and operator behavior (including tricky integer division).</li>
+            <li>Conditionals: truth tables, compound conditions, and defensive checks.</li>
+            <li>Loops: for/while patterns, counting vs sentinel loops, and termination reasoning.</li>
+            <li>Style standards: readable names, consistent formatting, and minimal “magic numbers.”</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 4 (Sessions 9–11): Methods, abstraction, and testing habits</b>
+          <div class="sub">Goal: stop writing “one huge method” and start building modular solutions.</div>
+          <ul>
+            <li>Method signatures, parameters, return values, and side effects.</li>
+            <li>Decomposition: how to split a problem into testable parts.</li>
+            <li>Test design: normal cases, boundary cases, and adversarial cases.</li>
+            <li>Debugging with evidence: show which test fails and why.</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 5 (Sessions 12–14): Objects, classes, and encapsulation (AP CSA core)</b>
+          <div class="sub">Goal: design class responsibilities and protect internal state using encapsulation.</div>
+          <ul>
+            <li>Instance variables, constructors, and object state over time.</li>
+            <li><code>private</code> variables and controlled access via methods (data hiding).</li>
+            <li>Class design: invariants (what must always be true) and how to preserve them.</li>
+            <li>Reading and writing code: interpret existing classes, not only write from scratch.</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 6 (Sessions 15–16): Arrays, ArrayList, and common patterns</b>
+          <div class="sub">Goal: master traversal patterns and avoid classic off-by-one bugs.</div>
+          <ul>
+            <li>Indexing, bounds, and safe traversal techniques.</li>
+            <li>Searching and filtering: linear search, “find first,” “count,” “collect matches.”</li>
+            <li>Mutation patterns: remove/insert carefully; reasoning about shifting elements.</li>
+            <li>Performance intuition: what gets slower as data grows (informal complexity).</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 7 (Sessions 17–18): AP CSP — internet, cybersecurity, and impact</b>
+          <div class="sub">Goal: connect computing to real systems and responsible decision-making.</div>
+          <ul>
+            <li>Internet basics: packets, routing, reliability, latency, and protocol roles.</li>
+            <li>Security: authentication vs authorization, encryption concepts, and common threats.</li>
+            <li>Impact: privacy, intellectual property, and evaluating claims with evidence.</li>
+            <li>Communication: writing a clear technical explanation for a non-technical reader.</li>
+          </ul>
+        </div>
+
+        <div class="module">
+          <b>Unit 8 (Sessions 19–20): Final project completion & academic demonstration</b>
+          <div class="sub">Goal: submit one final project with strong design, testing evidence, and documentation.</div>
+          <ul>
+            <li>Project requirements review, rubric mapping, and final QA checklist.</li>
+            <li>Demo narrative: what the program does, why it matters, and how it was built.</li>
+            <li>Documentation: setup, usage, design choices, limitations, and future work.</li>
+            <li><b>Final submission policy:</b> certificate requires a final project with <b>one submission</b>.</li>
+          </ul>
+        </div>
+
+        <div class="rule"></div>
+
+        <h2>Assessment and grading approach</h2>
+        <ul>
+          <li><b>Practice sets:</b> short algorithm + coding tasks for AP-style mastery and speed with correctness.</li>
+          <li><b>Checkpoint quizzes:</b> targeted checks for fundamentals (control flow, arrays, OOP reasoning).</li>
+          <li><b>Mini labs:</b> guided builds that emphasize design and testing evidence.</li>
+          <li><b>Final project:</b> a single final submission assessed on correctness, design clarity, documentation, and demonstration quality.</li>
+        </ul>
+
+        <h3>What “good performance” looks like</h3>
+        <ul>
+          <li>You can explain your algorithm in plain language, then implement it cleanly.</li>
+          <li>You can predict what your code will do before you run it (trace + reasoning).</li>
+          <li>You can produce tests that prove correctness, not just “it worked once.”</li>
+          <li>You can write code that someone else can read and maintain.</li>
+        </ul>
+
+        <div class="rule"></div>
+
+        <h2>Who this is for</h2>
+        <ul>
+          <li><b>Students taking AP CSP:</b> you will master the conceptual framework (data, internet, impact) with strong programming habits.</li>
+          <li><b>Students taking AP CSA:</b> you will cover the full Java-based CSA curriculum with deeper design and testing rigor.</li>
+          <li><b>Students planning for future CS study:</b> you will develop a stronger foundation for advanced high school / university CS courses.</li>
+        </ul>
+
+        <h2>Prerequisites</h2>
+        <ul>
+          <li>Comfort with basic algebra and logical reasoning.</li>
+          <li>Prior coding is helpful but not required (students who have coded will be pushed deeper).</li>
+          <li>Willingness to practice: consistent weekly problem-solving matters more than “talent.”</li>
+        </ul>
+
+      </section>
+
+      <!-- RIGHT: Quick facts, requirements, FAQ -->
+      <aside class="panel" aria-label="Program facts and policies">
+
+        <h2>Program at a glance</h2>
+        <div class="callout">
+          <div><b>Format:</b> Online (live instruction + guided practice)</div>
+          <div><b>Total sessions:</b> 20</div>
+          <div><b>Coverage:</b> AP CSP + AP CSA (complete) + deeper extensions</div>
+          <div><b>Deliverable:</b> Final project (single submission) + documentation</div>
+          <div class="small">This is a structured academic sequence designed for pre-college readiness.</div>
+        </div>
+
+        <h3>Typical weekly expectations</h3>
+        <table aria-label="Weekly expectations">
+          <tr>
+            <th>Live session</th>
+            <td>Instructor-led learning, examples, and guided reasoning practice.</td>
+          </tr>
+          <tr>
+            <th>Practice work</th>
+            <td>Problem sets and short coding tasks to build speed and correctness.</td>
+          </tr>
+          <tr>
+            <th>Project work</th>
+            <td>Incremental progress with clear milestones and documentation.</td>
+          </tr>
+          <tr>
+            <th>Office support</th>
+            <td>Help with debugging, concept clarification, and design feedback (as provided by the program).</td>
+          </tr>
+        </table>
+
+        <h3>Technology requirements</h3>
+        <table aria-label="Technology requirements">
+          <tr>
+            <th>Device</th>
+            <td>Laptop/desktop recommended (stable typing environment).</td>
+          </tr>
+          <tr>
+            <th>Internet</th>
+            <td>Stable connection suitable for live video instruction.</td>
+          </tr>
+          <tr>
+            <th>Software</th>
+            <td>Java development environment (for AP CSA) and a modern web browser (for AP CSP activities).</td>
+          </tr>
+          <tr>
+            <th>Accounts</th>
+            <td>Tools may include code submission platforms or repositories for documentation (as specified by instructors).</td>
+          </tr>
+        </table>
+
+        <h3>Certificate requirement</h3>
+        <div class="callout">
+          <div><b>Certificate eligibility:</b> completion of required coursework and submission of the final project.</div>
+          <div><b>Final project submission:</b> <span class="tag">One submission</span></div>
+          <div class="small">Students should plan ahead and maintain a clear, testable build process.</div>
+        </div>
+
+        <h3>Academic policies (summary)</h3>
+        <ul>
+          <li><b>Academic integrity:</b> original work is expected; assistance must be acknowledged per program rules.</li>
+          <li><b>Collaboration:</b> allowed only when explicitly permitted; final submission must reflect student understanding.</li>
+          <li><b>Respectful conduct:</b> professional behavior in live sessions and communications.</li>
+        </ul>
+
+        <div class="rule"></div>
+
+        <h2>Frequently asked questions</h2>
+
+        <h3>Is this only for AP students?</h3>
+        <p class="muted" style="margin:0;">
+          No. It is designed for AP readiness and includes full AP coverage, but it also supports students who
+          want a stronger CS foundation before future advanced study.
+        </p>
+
+        <h3>Will I learn both AP CSP and AP CSA?</h3>
+        <p class="muted" style="margin:0;">
+          Yes. The curriculum is structured to cover the conceptual scope of CSP and the Java/OOP programming scope of CSA,
+          plus additional depth in design, testing, and project quality.
+        </p>
+
+        <h3>What makes this “deeper than AP”?</h3>
+        <p class="muted" style="margin:0;">
+          Beyond coverage, the program emphasizes clean design, systematic testing, debugging with evidence,
+          and stronger algorithmic reasoning—skills that transfer to future CS courses.
+        </p>
+
+        <h3>What if I already know some Java?</h3>
+        <p class="muted" style="margin:0;">
+          You will move faster through basics and focus on deeper topics: better design, harder problems,
+          and stronger project requirements.
+        </p>
+
+        <div class="rule"></div>
+
+        <h2>Contact and references</h2>
+        <table aria-label="Contact and references">
+          <tr>
+            <th>Reference code</th>
+            <td>PCS-ONLINE-CSA-CSP</td>
+          </tr>
+          <tr>
+            <th>Program office</th>
+            <td>Pre-College Programs · Enrollment Services</td>
+          </tr>
+          <tr>
+            <th>Document type</th>
+            <td>Course Overview (Informational)</td>
+          </tr>
+        </table>
+
+        <p class="small">
+          For enrollment and payment questions, refer to your Enrollment Portal records and the program reference code above.
+        </p>
+
+      </aside>
+
+    </main>
+
+    <footer aria-label="Footer">
+      <div><b>Carnegie Mellon University</b><br/>Pre-College Programs · School of Computer Science</div>
+      <div>© Carnegie Mellon University</div>
+    </footer>
+
+  </div>
+</body>
+</html>
